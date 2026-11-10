@@ -214,30 +214,59 @@
         <div id="market-analysis-view" class="fade-in hidden">
             <div class="mb-6">
                 <h2 class="text-2xl font-black text-white uppercase tracking-wide">Competition & Market Analysis</h2>
-                <p class="text-sm text-zinc-400 mt-1">Competitor activity and customer experience priorities.</p>
+                <p class="text-sm text-zinc-400 mt-1">The following competitors were identified in the outlet updates. Opening status and the quoted rate are reported observations from those updates.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-                <section class="bg-[#121212] border border-[#27272a] rounded-xl shadow-lg overflow-hidden" aria-labelledby="market-competitor-updates-title">
+                <section class="bg-[#121212] border border-[#27272a] rounded-xl shadow-lg overflow-hidden md:col-span-2" aria-labelledby="market-competitor-updates-title">
                     <div class="bg-zinc-900/50 border-b border-zinc-800 px-6 py-4 flex items-center">
                         <div class="bg-blue-500/10 border border-blue-500/20 text-blue-400 p-2 rounded-lg mr-3">
                             <i class="fa-solid fa-store"></i>
                         </div>
-                        <h3 id="market-competitor-updates-title" class="text-lg font-bold text-white uppercase tracking-wide">Market Competitor Updates</h3>
+                        <h3 id="market-competitor-updates-title" class="text-lg font-bold text-white uppercase tracking-wide">Competitor Updates</h3>
                     </div>
-                    <ul class="p-6 space-y-4">
-                        <li class="flex items-start text-sm text-zinc-300">
-                            <i class="fa-solid fa-circle text-blue-400 text-[8px] mt-1.5 mr-3 flex-shrink-0"></i>
-                            <span>Key active competitors include <strong class="text-white">Altasa, Shawarma Sheea, Kawali, and Sufi.</strong></span>
-                        </li>
-                        <li class="flex items-start text-sm text-zinc-300">
-                            <i class="fa-solid fa-circle text-blue-400 text-[8px] mt-1.5 mr-3 flex-shrink-0"></i>
-                            <span>Sufi has opened a new branch past Companypady with expanded seating capacity, attracting heavy customer footfall.</span>
-                        </li>
-                    </ul>
+                    <div class="overflow-x-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-400" role="region" aria-label="Competitor updates by outlet" tabindex="0">
+                        <table class="w-full min-w-[640px] text-sm leading-relaxed">
+                            <caption class="sr-only">Competitors identified and reported updates for each outlet</caption>
+                            <thead class="bg-zinc-900 text-xs uppercase tracking-wide text-zinc-400">
+                                <tr>
+                                    <th scope="col" class="px-6 py-3 text-left">Outlet</th>
+                                    <th scope="col" class="px-6 py-3 text-left">Competitors Identified</th>
+                                    <th scope="col" class="px-6 py-3 text-left">Reported Update</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-zinc-800 last:border-0 align-top">
+                                    <th scope="row" class="px-6 py-4 text-left font-bold text-white">Aluva</th>
+                                    <td class="px-6 py-4 text-zinc-300">Soofi Mandi, T&amp;T, Al Reem, Sulthan Veedu and Shawarmashi</td>
+                                    <td class="px-6 py-4 text-zinc-400">Al Reem was reported as preparing to open.</td>
+                                </tr>
+                                <tr class="border-b border-zinc-800 last:border-0 align-top">
+                                    <th scope="row" class="px-6 py-4 text-left font-bold text-white">Kalamassery</th>
+                                    <td class="px-6 py-4 text-zinc-300">Al Baik / Broasted and Tharavadu</td>
+                                    <td class="px-6 py-4 text-zinc-400">Confirm whether “Broasted” is a separate competitor or part of the Al Baik name.</td>
+                                </tr>
+                                <tr class="border-b border-zinc-800 last:border-0 align-top">
+                                    <th scope="row" class="px-6 py-4 text-left font-bold text-white">LuLu</th>
+                                    <td class="px-6 py-4 text-zinc-300">Supreme Biryani</td>
+                                    <td class="px-6 py-4 text-zinc-400">Reported as an upcoming competitor, with a quoted rate of ₹180. The product and portion require confirmation.</td>
+                                </tr>
+                                <tr class="border-b border-zinc-800 last:border-0 align-top">
+                                    <th scope="row" class="px-6 py-4 text-left font-bold text-white">Edachira</th>
+                                    <td class="px-6 py-4 text-zinc-300">Ponjikkara Kitchen and Al Reem</td>
+                                    <td class="px-6 py-4 text-zinc-400">Al Reem was reported as preparing to open. The spelling of Ponjikkara Kitchen requires confirmation.</td>
+                                </tr>
+                                <tr class="border-b border-zinc-800 last:border-0 align-top">
+                                    <th scope="row" class="px-6 py-4 text-left font-bold text-white">Kakkanad</th>
+                                    <td class="px-6 py-4 text-zinc-300">Club Shawaya and Arabian Palace</td>
+                                    <td class="px-6 py-4 text-zinc-400">Both were identified as competitors for the outlet.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
                 </section>
 
-                <section class="bg-[#121212] border border-[#27272a] rounded-xl shadow-lg overflow-hidden" aria-labelledby="market-analysis-plan-title">
+                <section class="bg-[#121212] border border-[#27272a] rounded-xl shadow-lg overflow-hidden md:col-span-2" aria-labelledby="market-analysis-plan-title">
                     <div class="bg-zinc-900/50 border-b border-zinc-800 px-6 py-4 flex items-center">
                         <div class="bg-orange-500/10 border border-orange-500/20 text-orange-400 p-2 rounded-lg mr-3">
                             <i class="fa-solid fa-list-check"></i>
