@@ -495,32 +495,32 @@
             {
                 outlet: "Aluva & Kalamassery",
                 completed: [
-                    { date: "09 September 2026", type: "Gel Application", location: "Main Outlets" },
-                    { date: "21 September 2026", type: "Spray Treatment", location: "Main Outlets" }
-                ],
-                planned: [
                     { date: "10 October 2026", type: "Gel Application", location: "Main Outlets" },
                     { date: "22 October 2026", type: "Spray Treatment", location: "Main Outlets" }
+                ],
+                planned: [
+                    { date: "10 November 2026", type: "Gel Service", location: "Main Outlets" },
+                    { date: "26 November 2026", type: "Second Service", location: "Main Outlets" }
                 ]
             },
             {
                 outlet: "Kakkanad & Edachira",
                 completed: [
-                    { date: "10 September 2026", type: "Gel Application", location: "Main Outlets" },
-                    { date: "22 September 2026", type: "Spray Treatment", location: "Main Outlets" }
-                ],
-                planned: [
                     { date: "11 October 2026", type: "Gel Application", location: "Main Outlets" },
                     { date: "23 October 2026", type: "Spray Treatment", location: "Main Outlets" }
+                ],
+                planned: [
+                    { date: "12 November 2026", type: "Pest Control Service", location: "Main Outlets" },
+                    { date: "23 November 2026", type: "Spray Service", location: "Main Outlets" }
                 ]
             },
             {
                 outlet: "LuLu",
-                completed: [],
-                planned: [
+                completed: [
                     { date: "12 October 2026", type: "Gel Application", location: "LuLu" },
                     { date: "24 October 2026", type: "Spray Treatment", location: "LuLu" }
-                ]
+                ],
+                planned: []
             }
         ];
 
@@ -689,8 +689,8 @@
                 let completedSection = completedHTML ? `
                     <div class="mb-5">
                         <h4 class="text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3 flex items-center justify-between">
-                            <span>Completed Treatments</span>
-                            <span class="bg-green-500/10 text-green-400 text-[10px] px-2 py-0.5 rounded border border-green-500/20">Completed</span>
+                            <span>October 2026</span>
+                            <span class="bg-green-500/10 text-green-400 text-[10px] px-2 py-0.5 rounded border border-green-500/20">Done</span>
                         </h4>
                         <div class="bg-zinc-900/50 rounded-lg p-3 border border-zinc-800">
                             ${completedHTML}
@@ -709,15 +709,15 @@
                         </div>
                         <div class="p-6">
                             ${completedSection}
-                            <div>
+                            ${plannedHTML ? `<div>
                                 <h4 class="text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3 flex items-center justify-between">
-                                    <span>October 2026 Plan</span>
+                                    <span>November 2026 Plan</span>
                                     <span class="bg-blue-500/10 text-blue-400 text-[10px] px-2 py-0.5 rounded border border-blue-500/20">Plan</span>
                                 </h4>
                                 <div class="bg-zinc-900 rounded-lg p-3 border border-zinc-700 shadow-inner">
                                     ${plannedHTML}
                                 </div>
-                            </div>
+                            </div>` : ''}
                         </div>
                     </div>
                 `;
