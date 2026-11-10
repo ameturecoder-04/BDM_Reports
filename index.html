@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BDM September Report</title>
+    <title>BDM October Report</title>
     
     <!-- External Dependencies: Tailwind, Chart.js, FontAwesome, Google Fonts -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -49,7 +49,7 @@
                             <img src="IMG/PKLOGO.png" onerror="this.onerror=null; this.src='https://placehold.co/150x50/121212/ec4899?text=LOGO'" alt="Company Logo" class="h-14 w-auto object-contain rounded border border-zinc-800">
                         </div>
                         <div class="ml-4 min-w-0">
-                            <h1 class="text-lg font-black bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 bg-clip-text text-transparent tracking-tight uppercase">BDM September Report</h1>
+                            <h1 class="text-lg font-black bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 bg-clip-text text-transparent tracking-tight uppercase">BDM October Report</h1>
                             <p class="text-[10px] text-zinc-400 font-medium tracking-wider uppercase">Executive Consolidated Dashboard</p>
                         </div>
                     </div>
@@ -87,25 +87,25 @@
             <div class="mb-6 flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4">
                 <div>
                     <h2 class="text-2xl font-black text-white uppercase tracking-wide">Maintenance & Repair Status</h2>
-                    <p class="text-sm text-zinc-400 mt-1">Recent resolutions, cost optimizations, and upcoming plans.</p>
+                    <p class="text-sm text-zinc-400 mt-1">Completed maintenance and facility improvements for October, with upcoming work planned for November.</p>
                 </div>
                 <div class="flex space-x-2 bg-zinc-900 border border-zinc-800 p-1.5 rounded-lg overflow-x-auto no-scrollbar shadow-inner">
-                    <button onclick="switchMaintTab('september-report')" id="maint-tab-september-report" class="px-4 py-1.5 rounded-md text-sm font-bold bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 text-white shadow-sm whitespace-nowrap">
-                        September Report
+                    <button onclick="switchMaintTab('october-report')" id="maint-tab-october-report" class="px-4 py-1.5 rounded-md text-sm font-bold bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 text-white shadow-sm whitespace-nowrap">
+                        October Report
                     </button>
-                    <button onclick="switchMaintTab('october')" id="maint-tab-october" class="px-4 py-1.5 rounded-md text-sm font-medium text-zinc-400 hover:text-white hover:bg-zinc-800 transition-colors whitespace-nowrap">
-                        October Plan
+                    <button onclick="switchMaintTab('november')" id="maint-tab-november" class="px-4 py-1.5 rounded-md text-sm font-medium text-zinc-400 hover:text-white hover:bg-zinc-800 transition-colors whitespace-nowrap">
+                        November Plan
                     </button>
                 </div>
             </div>
             
-            <!-- Sub-tab Container: September Report -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 fade-in" id="maintenance-september-report-container">
+            <!-- Sub-tab Container: October Report -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 fade-in" id="maintenance-october-report-container">
                 <!-- Populated by JS -->
             </div>
 
-            <!-- Sub-tab Container: October Plan -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 hidden fade-in" id="maintenance-october-container">
+            <!-- Sub-tab Container: November Plan -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 hidden fade-in" id="maintenance-november-container">
                 <!-- Populated by JS -->
             </div>
         </div>
@@ -302,107 +302,172 @@
         // DATA DEFINITIONS
         // ==========================================
 
-        const septemberReportData = [
+        const octoberReportData = [
             {
-                outlet: "Aluva Branch",
-                icon: "fa-store",
-                theme: { text: "text-blue-400", bg: "bg-blue-500/10 border border-blue-500/20" },
-                categories: [
+                "outlet": "Aluva",
+                "icon": "fa-store",
+                "theme": {
+                    "text": "text-blue-400",
+                    "bg": "bg-blue-500/10 border border-blue-500/20"
+                },
+                "categories": [
                     {
-                        name: "Kitchen & Equipment Maintenance",
-                        icon: "fa-kitchen-set",
-                        tasks: [
-                            "Resolved operational issues with the Shawaya machine.",
-                            "Reset and refitted the gas pipeline connections in the Mandi section."
-                        ]
-                    },
-                    {
-                        name: "Plumbing & Facility Operations",
-                        icon: "fa-faucet-drip",
-                        tasks: [
-                            "Repaired and serviced the customer hand-wash counter and fixtures.",
-                            "Fixed a water leak in the Hindi staff quarters."
+                        "name": "Completed Maintenance and Facility Improvements",
+                        "icon": "fa-screwdriver-wrench",
+                        "tasks": [
+                            "Cleaned and repaired all air-conditioning units.",
+                            "Completed a machine repair; the equipment type requires confirmation.",
+                            "Replaced the toilet seat cover and repaired the toilet fixture.",
+                            "Replaced the angle valve.",
+                            "Replaced the broken dome light.",
+                            "Cleared the bathroom blockage at the ladies’ hostel.",
+                            "Replaced the tap in the glass washing area.",
+                            "Repaired the lift in the mandi section.",
+                            "Repaired the shawaya machine switch.",
+                            "Cleaned the alfaham hood."
                         ]
                     }
                 ]
             },
             {
-                outlet: "Edachira Branch",
-                icon: "fa-store",
-                theme: { text: "text-cyan-400", bg: "bg-cyan-500/10 border border-cyan-500/20" },
-                categories: [
+                "outlet": "Kalamassery",
+                "icon": "fa-store",
+                "theme": {
+                    "text": "text-cyan-400",
+                    "bg": "bg-cyan-500/10 border border-cyan-500/20"
+                },
+                "categories": [
                     {
-                        name: "Plumbing & Fittings",
-                        icon: "fa-faucet-drip",
-                        tasks: [
-                            "Repaired the toilet seat cover and serviced the flush mechanism."
-                        ]
-                    },
-                    {
-                        name: "Electrical & Signage Works",
-                        icon: "fa-lightbulb",
-                        tasks: [
-                            "Repaired the front signage light and restored illumination to the main logo board."
-                        ]
-                    }
-                ]
-            },
-            {
-                outlet: "Central Kitchen & Operations",
-                icon: "fa-building",
-                theme: { text: "text-emerald-400", bg: "bg-emerald-500/10 border border-emerald-500/20" },
-                categories: [
-                    {
-                        name: "Electrical Works",
-                        icon: "fa-bolt",
-                        tasks: [
-                            "Reset and repaired the fan in the Production Manager's room."
+                        "name": "Completed Maintenance and Facility Improvements",
+                        "icon": "fa-screwdriver-wrench",
+                        "tasks": [
+                            "Completed cement work in the storeroom.",
+                            "Completed the juice counter work.",
+                            "Fixed the light and mirror.",
+                            "Repaired the washing area.",
+                            "Repaired the shawarma machine.",
+                            "Rectified the pipe leakage in the passing area.",
+                            "Completed tile work in the front area.",
+                            "Refixed the toilet seat cover."
                         ]
                     }
                 ]
             },
             {
-                outlet: "Corporate Projects",
-                icon: "fa-building",
-                theme: { text: "text-purple-400", bg: "bg-purple-500/10 border border-purple-500/20" },
-                categories: [
+                "outlet": "LuLu",
+                "icon": "fa-store",
+                "theme": {
+                    "text": "text-purple-400",
+                    "bg": "bg-purple-500/10 border border-purple-500/20"
+                },
+                "categories": [
                     {
-                        name: "Project Milestones",
-                        icon: "fa-helmet-safety",
-                        tasks: [
-                            "Completed the Lulu project work for September."
+                        "name": "Completed Maintenance and Facility Improvements",
+                        "icon": "fa-screwdriver-wrench",
+                        "tasks": [
+                            "Repaired the tawa (griddle) and fryer."
+                        ]
+                    }
+                ]
+            },
+            {
+                "outlet": "Edachira",
+                "icon": "fa-store",
+                "theme": {
+                    "text": "text-emerald-400",
+                    "bg": "bg-emerald-500/10 border border-emerald-500/20"
+                },
+                "categories": [
+                    {
+                        "name": "Completed Maintenance and Facility Improvements",
+                        "icon": "fa-screwdriver-wrench",
+                        "tasks": [
+                            "Repaired the signboard and clip-on board.",
+                            "Repaired the fryer and the washing area fan.",
+                            "Completed the pipeline work."
+                        ]
+                    }
+                ]
+            },
+            {
+                "outlet": "Kakkanad",
+                "icon": "fa-store",
+                "theme": {
+                    "text": "text-orange-400",
+                    "bg": "bg-orange-500/10 border border-orange-500/20"
+                },
+                "categories": [
+                    {
+                        "name": "Completed Maintenance and Facility Improvements",
+                        "icon": "fa-screwdriver-wrench",
+                        "tasks": [
+                            "Replaced the pipe spindle in the washing area.",
+                            "Repaired the air blower.",
+                            "Refixed the broken tiles.",
+                            "Thoroughly cleaned the entire area."
+                        ]
+                    }
+                ]
+            },
+            {
+                "outlet": "Common Works",
+                "icon": "fa-building",
+                "theme": {
+                    "text": "text-pink-400",
+                    "bg": "bg-pink-500/10 border border-pink-500/20"
+                },
+                "categories": [
+                    {
+                        "name": "Completed Maintenance and Facility Improvements",
+                        "icon": "fa-screwdriver-wrench",
+                        "tasks": [
+                            "Installed hairnet holders in all outlets.",
+                            "Completed tile work in the office.",
+                            "Installed clothes-hanging hooks in all staff rooms.",
+                            "Removed waste from all staff rooms."
                         ]
                     }
                 ]
             }
         ];
 
-        const octoberPlanData = [
+        const novemberPlanData = [
             {
-                outlet: "Corporate Projects",
-                icon: "fa-building",
-                theme: { text: "text-purple-400", bg: "bg-purple-500/10 border border-purple-500/20" },
-                categories: [
+                "outlet": "Aluva",
+                "icon": "fa-store",
+                "theme": {
+                    "text": "text-blue-400",
+                    "bg": "bg-blue-500/10 border border-blue-500/20"
+                },
+                "categories": [
                     {
-                        name: "Office Setup & Completion",
-                        icon: "fa-briefcase",
-                        tasks: [
-                            "Begin setting up a room in the old office.",
-                            "Complete the remaining work at the new office."
+                        "name": "Upcoming Maintenance Plan",
+                        "icon": "fa-screwdriver-wrench",
+                        "tasks": [
+                            "Repaint the chairs and tables.",
+                            "Set up the manager’s room in the old office.",
+                            "Complete the roadside hoarding installation and remaining signage works.",
+                            "Install a microphone in the pantry area.",
+                            "Refix the tiles in the shawarma area and the floor tiles.",
+                            "Complete the pending electrical panel work."
                         ]
-                    },
+                    }
+                ]
+            },
+            {
+                "outlet": "Kalamassery",
+                "icon": "fa-store",
+                "theme": {
+                    "text": "text-cyan-400",
+                    "bg": "bg-cyan-500/10 border border-cyan-500/20"
+                },
+                "categories": [
                     {
-                        name: "Central Kitchen",
-                        icon: "fa-kitchen-set",
-                        tasks: [
-                            "Begin work on the Central Kitchen."
-                        ]
-                    },
-                    {
-                        name: "Outlet Maintenance",
-                        icon: "fa-screwdriver-wrench",
-                        tasks: [
-                            "Complete pending maintenance work across all outlets."
+                        "name": "Upcoming Maintenance Plan",
+                        "icon": "fa-screwdriver-wrench",
+                        "tasks": [
+                            "Complete the remaining renovation work.",
+                            "Trim the tree branches."
                         ]
                     }
                 ]
@@ -554,8 +619,8 @@
 
         function init() {
             // Render basic tabs on initial load
-            renderMaintenanceCards(septemberReportData, 'maintenance-september-report-container');
-            renderMaintenanceCards(octoberPlanData, 'maintenance-october-container');
+            renderMaintenanceCards(octoberReportData, 'maintenance-october-report-container');
+            renderMaintenanceCards(novemberPlanData, 'maintenance-november-container');
             renderPestControl();
             renderCompliance(); 
             renderAdminLogistics();
@@ -595,15 +660,15 @@
 
         // Sub-Tab Switcher for Operations & Maintenance
         function switchMaintTab(tab) {
-            const reportContainer = document.getElementById('maintenance-september-report-container');
-            const planContainer = document.getElementById('maintenance-october-container');
-            const reportBtn = document.getElementById('maint-tab-september-report');
-            const planBtn = document.getElementById('maint-tab-october');
+            const reportContainer = document.getElementById('maintenance-october-report-container');
+            const planContainer = document.getElementById('maintenance-november-container');
+            const reportBtn = document.getElementById('maint-tab-october-report');
+            const planBtn = document.getElementById('maint-tab-november');
 
             const activeClass = "px-4 py-1.5 rounded-md text-sm font-bold bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 text-white shadow-sm whitespace-nowrap";
             const inactiveClass = "px-4 py-1.5 rounded-md text-sm font-medium text-zinc-400 hover:text-white hover:bg-zinc-800 transition-colors whitespace-nowrap";
 
-            if (tab === 'september-report') {
+            if (tab === 'october-report') {
                 reportContainer.classList.remove('hidden');
                 planContainer.classList.add('hidden');
                 reportBtn.className = activeClass;
