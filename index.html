@@ -69,8 +69,8 @@
                         <button onclick="switchTab('market-analysis')" id="tab-market-analysis" class="w-max shrink-0 md:w-full flex items-center justify-start px-4 py-3 rounded-lg text-left text-sm font-medium transition-colors text-zinc-400 hover:text-white hover:bg-zinc-800 border border-transparent whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black">
                             <i class="fa-solid fa-chart-line mr-3 w-5 text-center"></i>Market Analysis
                         </button>
-                        <button onclick="switchTab('biju-naim')" id="tab-biju-naim" class="w-max shrink-0 md:w-full flex items-center justify-start px-4 py-3 rounded-lg text-left text-sm font-medium transition-colors text-zinc-400 hover:text-white hover:bg-zinc-800 border border-transparent whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black">
-                            <i class="fa-solid fa-user-group mr-3 w-5 text-center"></i>Biju & Naim
+                        <button onclick="switchTab('fire-extinguisher')" id="tab-fire-extinguisher" class="w-max shrink-0 md:w-full flex items-center justify-start px-4 py-3 rounded-lg text-left text-sm font-medium transition-colors text-zinc-400 hover:text-white hover:bg-zinc-800 border border-transparent whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black">
+                            <i class="fa-solid fa-fire-extinguisher mr-3 w-5 text-center"></i>Fire Extinguisher
                         </button>
                     </nav>
                 </div>
@@ -271,35 +271,60 @@
         </div>
 
         <!-- ========================================== -->
-        <!-- TAB 6: BIJU & NAIM -->
+        <!-- TAB 6: FIRE EXTINGUISHER -->
         <!-- ========================================== -->
-        <div id="biju-naim-view" class="fade-in hidden">
+        <div id="fire-extinguisher-view" class="fade-in hidden">
             <div class="mb-6">
-                <h2 class="text-2xl font-black text-white uppercase tracking-wide">Biju & Naim</h2>
-                <p class="text-sm text-zinc-400 mt-1">September attendance updates.</p>
+                <h2 class="text-2xl font-black text-white uppercase tracking-wide">Fire Extinguisher Maintenance and Validity Status</h2>
             </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-                <article class="bg-[#121212] border border-[#27272a] rounded-xl shadow-lg overflow-hidden">
-                    <div class="bg-zinc-900/50 border-b border-zinc-800 px-6 py-4 flex items-center">
-                        <div class="bg-blue-500/10 border border-blue-500/20 text-blue-400 p-2 rounded-lg mr-3">
-                            <i class="fa-solid fa-user"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-white uppercase tracking-wide">Biju</h3>
-                    </div>
-                    <p class="p-6 text-sm text-zinc-300 leading-relaxed">Worked on his scheduled day off on 13 September and took leave on 19 September.</p>
-                </article>
-
-                <article class="bg-[#121212] border border-[#27272a] rounded-xl shadow-lg overflow-hidden">
-                    <div class="bg-zinc-900/50 border-b border-zinc-800 px-6 py-4 flex items-center">
-                        <div class="bg-green-500/10 border border-green-500/20 text-green-400 p-2 rounded-lg mr-3">
-                            <i class="fa-solid fa-user-check"></i>
-                        </div>
-                        <h3 class="text-lg font-bold text-white uppercase tracking-wide">Naim</h3>
-                    </div>
-                    <p class="p-6 text-sm text-zinc-300 leading-relaxed">Present for all scheduled working days in September.</p>
-                </article>
-            </div>
+            <section class="bg-[#121212] border border-[#27272a] rounded-xl shadow-lg overflow-hidden mb-6">
+                <div class="overflow-x-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-orange-400" role="region" aria-label="Fire extinguisher status by outlet" tabindex="0">
+                    <table class="w-full min-w-[640px] text-sm leading-relaxed">
+                        <caption class="sr-only">Fire extinguisher status and expiry dates for each outlet</caption>
+                        <thead class="bg-zinc-900 text-xs uppercase tracking-wide text-zinc-400">
+                            <tr>
+                                <th scope="col" class="px-6 py-3 text-left">Outlet</th>
+                                <th scope="col" class="px-6 py-3 text-left">Fire Extinguisher Status</th>
+                                <th scope="col" class="px-6 py-3 text-left">Expiry Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-zinc-800 last:border-0 align-top">
+                                <th scope="row" class="px-6 py-4 text-left font-bold text-white">Kalamassery</th>
+                                <td class="px-6 py-4 text-zinc-300">CO₂ and powder extinguishers valid</td>
+                                <td class="px-6 py-4 text-zinc-400 whitespace-nowrap">12 March 2027</td>
+                            </tr>
+                            <tr class="border-b border-zinc-800 last:border-0 align-top">
+                                <th scope="row" class="px-6 py-4 text-left font-bold text-white">Kakkanad</th>
+                                <td class="px-6 py-4 text-zinc-300">Given for refilling</td>
+                                <td class="px-6 py-4 text-zinc-400 whitespace-nowrap">20 November 2027</td>
+                            </tr>
+                            <tr class="border-b border-zinc-800 last:border-0 align-top">
+                                <th scope="row" class="px-6 py-4 text-left font-bold text-white">Edachira</th>
+                                <td class="px-6 py-4 text-zinc-300">Given for refilling</td>
+                                <td class="px-6 py-4 text-zinc-400 whitespace-nowrap">20 November 2027</td>
+                            </tr>
+                            <tr class="border-b border-zinc-800 last:border-0 align-top">
+                                <th scope="row" class="px-6 py-4 text-left font-bold text-white">Aluva</th>
+                                <td class="px-6 py-4 text-zinc-300">Given for refilling</td>
+                                <td class="px-6 py-4 text-zinc-400 whitespace-nowrap">20 November 2027</td>
+                            </tr>
+                            <tr class="border-b border-zinc-800 last:border-0 align-top">
+                                <th scope="row" class="px-6 py-4 text-left font-bold text-white">LuLu</th>
+                                <td class="px-6 py-4 text-zinc-300">Fire extinguishers valid</td>
+                                <td class="px-6 py-4 text-zinc-400 whitespace-nowrap">02 September 2027</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section class="bg-[#121212] border border-[#27272a] rounded-xl shadow-lg p-6 mb-12" aria-labelledby="fire-extinguisher-updates-title">
+                <h3 id="fire-extinguisher-updates-title" class="text-lg font-bold text-white mb-4">Additional Updates</h3>
+                <ul class="space-y-3 text-sm text-zinc-300 leading-relaxed">
+                    <li><strong class="text-white">Cylinder Refilling:</strong> 6 fire extinguisher cylinders given for refilling from Kakkanad, Edachira and Aluva.</li>
+                    <li><strong class="text-white">Standby Date:</strong> 20 November 2027.</li>
+                </ul>
+            </section>
         </div>
 
         </main>
@@ -635,8 +660,8 @@
         }
 
         function switchTab(tabId) {
-            const views = ['ops-maint-view', 'utilities-view', 'admin-comp-view', 'pest-control-view', 'market-analysis-view', 'biju-naim-view'];
-            const btns = ['tab-ops-maint', 'tab-utilities', 'tab-admin-comp', 'tab-pest-control', 'tab-market-analysis', 'tab-biju-naim'];
+            const views = ['ops-maint-view', 'utilities-view', 'admin-comp-view', 'pest-control-view', 'market-analysis-view', 'fire-extinguisher-view'];
+            const btns = ['tab-ops-maint', 'tab-utilities', 'tab-admin-comp', 'tab-pest-control', 'tab-market-analysis', 'tab-fire-extinguisher'];
             const activeClass = "w-max shrink-0 md:w-full flex items-center justify-start px-4 py-3 rounded-lg text-left text-sm font-bold transition-all bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 text-white shadow-lg shadow-pink-500/20 border border-transparent whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black";
             const inactiveClass = "w-max shrink-0 md:w-full flex items-center justify-start px-4 py-3 rounded-lg text-left text-sm font-medium transition-colors text-zinc-400 hover:text-white hover:bg-zinc-800 border border-transparent whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black";
 
