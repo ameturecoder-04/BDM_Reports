@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BDM October Report</title>
+    <title>BDM November Report</title>
     
     <!-- External Dependencies: Tailwind, Chart.js, FontAwesome, Google Fonts -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -49,7 +49,7 @@
                             <img src="IMG/PKLOGO.png" onerror="this.onerror=null; this.src='https://placehold.co/150x50/121212/ec4899?text=LOGO'" alt="Company Logo" class="h-14 w-auto object-contain rounded border border-zinc-800">
                         </div>
                         <div class="ml-4 min-w-0">
-                            <h1 class="text-lg font-black bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 bg-clip-text text-transparent tracking-tight uppercase">BDM October Report</h1>
+                            <h1 class="text-lg font-black bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 bg-clip-text text-transparent tracking-tight uppercase">BDM November Report</h1>
                             <p class="text-[10px] text-zinc-400 font-medium tracking-wider uppercase">Executive Consolidated Dashboard</p>
                         </div>
                     </div>
@@ -65,9 +65,6 @@
                         </button>
                         <button onclick="switchTab('pest-control')" id="tab-pest-control" class="w-max shrink-0 md:w-full flex items-center justify-start px-4 py-3 rounded-lg text-left text-sm font-medium transition-colors text-zinc-400 hover:text-white hover:bg-zinc-800 border border-transparent whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black">
                             <i class="fa-solid fa-bug-slash mr-3 w-5 text-center"></i>Pest Control
-                        </button>
-                        <button onclick="switchTab('market-analysis')" id="tab-market-analysis" class="w-max shrink-0 md:w-full flex items-center justify-start px-4 py-3 rounded-lg text-left text-sm font-medium transition-colors text-zinc-400 hover:text-white hover:bg-zinc-800 border border-transparent whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black">
-                            <i class="fa-solid fa-chart-line mr-3 w-5 text-center"></i>Market Analysis
                         </button>
                         <button onclick="switchTab('fire-extinguisher')" id="tab-fire-extinguisher" class="w-max shrink-0 md:w-full flex items-center justify-start px-4 py-3 rounded-lg text-left text-sm font-medium transition-colors text-zinc-400 hover:text-white hover:bg-zinc-800 border border-transparent whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black">
                             <i class="fa-solid fa-fire-extinguisher mr-3 w-5 text-center"></i>Fire Extinguisher
@@ -87,25 +84,25 @@
             <div class="mb-6 flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4">
                 <div>
                     <h2 class="text-2xl font-black text-white uppercase tracking-wide">Maintenance & Repair Status</h2>
-                    <p class="text-sm text-zinc-400 mt-1">Completed maintenance and facility improvements for October, with upcoming work planned for November.</p>
+                    <p class="text-sm text-zinc-400 mt-1">Completed maintenance and facility improvements for November, with upcoming work planned for December.</p>
                 </div>
                 <div class="flex space-x-2 bg-zinc-900 border border-zinc-800 p-1.5 rounded-lg overflow-x-auto no-scrollbar shadow-inner">
-                    <button onclick="switchMaintTab('october-report')" id="maint-tab-october-report" class="px-4 py-1.5 rounded-md text-sm font-bold bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 text-white shadow-sm whitespace-nowrap">
-                        October Report
+                    <button onclick="switchMaintTab('november-report')" id="maint-tab-november-report" class="px-4 py-1.5 rounded-md text-sm font-bold bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 text-white shadow-sm whitespace-nowrap">
+                        November Report
                     </button>
-                    <button onclick="switchMaintTab('november')" id="maint-tab-november" class="px-4 py-1.5 rounded-md text-sm font-medium text-zinc-400 hover:text-white hover:bg-zinc-800 transition-colors whitespace-nowrap">
-                        November Plan
+                    <button onclick="switchMaintTab('december')" id="maint-tab-december" class="px-4 py-1.5 rounded-md text-sm font-medium text-zinc-400 hover:text-white hover:bg-zinc-800 transition-colors whitespace-nowrap">
+                        December Plan
                     </button>
                 </div>
             </div>
             
-            <!-- Sub-tab Container: October Report -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 fade-in" id="maintenance-october-report-container">
+            <!-- Sub-tab Container: November Report -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 fade-in" id="maintenance-november-report-container">
                 <!-- Populated by JS -->
             </div>
 
-            <!-- Sub-tab Container: November Plan -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 hidden fade-in" id="maintenance-november-container">
+            <!-- Sub-tab Container: December Plan -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 hidden fade-in" id="maintenance-december-container">
                 <!-- Populated by JS -->
             </div>
         </div>
@@ -115,11 +112,12 @@
         <!-- ========================================== -->
         <div id="utilities-view" class="fade-in hidden">
             
+
             <!-- Electricity Section -->
             <div class="mb-6 flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4">
                 <div>
                     <h2 class="text-2xl font-black text-white uppercase tracking-wide">Electricity (KSEB) Analysis</h2>
-                    <p class="text-sm text-zinc-400 mt-1">Month-over-month electricity consumption comparison.</p>
+                    <p class="text-sm text-zinc-400 mt-1">Latest recorded electricity bills, including November and December 2026 where available.</p>
                 </div>
                 <div class="flex space-x-2 bg-zinc-900 border border-zinc-800 p-1.5 rounded-lg overflow-x-auto no-scrollbar shadow-inner" id="kseb-filters">
                     <!-- Populated by JS -->
@@ -135,7 +133,7 @@
             <div class="mb-6 flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4">
                 <div>
                     <h2 class="text-2xl font-black text-white uppercase tracking-wide">Water Utility Analysis</h2>
-                    <p class="text-sm text-zinc-400 mt-1">Month-over-month water consumption comparison.</p>
+                    <p class="text-sm text-zinc-400 mt-1">Latest recorded water bills, including November and December 2026 where available.</p>
                 </div>
             </div>
             <div id="water-charts-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -207,71 +205,8 @@
                 <!-- Populated by JS -->
             </div>
         </div>
-
         <!-- ========================================== -->
-        <!-- TAB 5: COMPETITION & MARKET ANALYSIS -->
-        <!-- ========================================== -->
-        <div id="market-analysis-view" class="fade-in hidden">
-            <div class="mb-6">
-                <h2 class="text-2xl font-black text-white uppercase tracking-wide">Competition & Market Analysis</h2>
-                <p class="text-sm text-zinc-400 mt-1">The following competitors were identified in the outlet updates. Opening status and the quoted rate are reported observations from those updates.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
-                <section class="bg-[#121212] border border-[#27272a] rounded-xl shadow-lg overflow-hidden md:col-span-2" aria-labelledby="market-competitor-updates-title">
-                    <div class="bg-zinc-900/50 border-b border-zinc-800 px-6 py-4 flex items-center">
-                        <div class="bg-blue-500/10 border border-blue-500/20 text-blue-400 p-2 rounded-lg mr-3">
-                            <i class="fa-solid fa-store"></i>
-                        </div>
-                        <h3 id="market-competitor-updates-title" class="text-lg font-bold text-white uppercase tracking-wide">Competitor Updates</h3>
-                    </div>
-                    <div class="overflow-x-auto focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-400" role="region" aria-label="Competitor updates by outlet" tabindex="0">
-                        <table class="w-full min-w-[640px] text-sm leading-relaxed">
-                            <caption class="sr-only">Competitors identified and reported updates for each outlet</caption>
-                            <thead class="bg-zinc-900 text-xs uppercase tracking-wide text-zinc-400">
-                                <tr>
-                                    <th scope="col" class="px-6 py-3 text-left">Outlet</th>
-                                    <th scope="col" class="px-6 py-3 text-left">Competitors Identified</th>
-                                    <th scope="col" class="px-6 py-3 text-left">Reported Update</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr class="border-b border-zinc-800 last:border-0 align-top">
-                                    <th scope="row" class="px-6 py-4 text-left font-bold text-white">Aluva</th>
-                                    <td class="px-6 py-4 text-zinc-300">Soofi Mandi, T&amp;T, Al Reem, Sulthan Veedu and Shawarmashi</td>
-                                    <td class="px-6 py-4 text-zinc-400">Al Reem was reported as preparing to open.</td>
-                                </tr>
-                                <tr class="border-b border-zinc-800 last:border-0 align-top">
-                                    <th scope="row" class="px-6 py-4 text-left font-bold text-white">Kalamassery</th>
-                                    <td class="px-6 py-4 text-zinc-300">Al Baik / Broasted and Tharavadu</td>
-                                    <td class="px-6 py-4 text-zinc-400">Confirm whether “Broasted” is a separate competitor or part of the Al Baik name.</td>
-                                </tr>
-                                <tr class="border-b border-zinc-800 last:border-0 align-top">
-                                    <th scope="row" class="px-6 py-4 text-left font-bold text-white">LuLu</th>
-                                    <td class="px-6 py-4 text-zinc-300">Supreme Biryani</td>
-                                    <td class="px-6 py-4 text-zinc-400">Reported as an upcoming competitor, with a quoted rate of ₹180. The product and portion require confirmation.</td>
-                                </tr>
-                                <tr class="border-b border-zinc-800 last:border-0 align-top">
-                                    <th scope="row" class="px-6 py-4 text-left font-bold text-white">Edachira</th>
-                                    <td class="px-6 py-4 text-zinc-300">Ponjikkara Kitchen and Al Reem</td>
-                                    <td class="px-6 py-4 text-zinc-400">Al Reem was reported as preparing to open. The spelling of Ponjikkara Kitchen requires confirmation.</td>
-                                </tr>
-                                <tr class="border-b border-zinc-800 last:border-0 align-top">
-                                    <th scope="row" class="px-6 py-4 text-left font-bold text-white">Kakkanad</th>
-                                    <td class="px-6 py-4 text-zinc-300">Club Shawaya and Arabian Palace</td>
-                                    <td class="px-6 py-4 text-zinc-400">Both were identified as competitors for the outlet.</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </section>
-
-
-            </div>
-        </div>
-
-        <!-- ========================================== -->
-        <!-- TAB 6: FIRE EXTINGUISHER -->
+        <!-- TAB 5: FIRE EXTINGUISHER -->
         <!-- ========================================== -->
         <div id="fire-extinguisher-view" class="fade-in hidden">
             <div class="mb-6">
@@ -296,18 +231,18 @@
                             </tr>
                             <tr class="border-b border-zinc-800 last:border-0 align-top">
                                 <th scope="row" class="px-6 py-4 text-left font-bold text-white">Kakkanad</th>
-                                <td class="px-6 py-4 text-zinc-300">Given for refilling</td>
-                                <td class="px-6 py-4 text-zinc-400 whitespace-nowrap">20 November 2027</td>
+                                <td class="px-6 py-4 text-zinc-300">Refilled on 13 November 2026</td>
+                                <td class="px-6 py-4 text-zinc-400 whitespace-nowrap">12 November 2027</td>
                             </tr>
                             <tr class="border-b border-zinc-800 last:border-0 align-top">
                                 <th scope="row" class="px-6 py-4 text-left font-bold text-white">Edachira</th>
-                                <td class="px-6 py-4 text-zinc-300">Given for refilling</td>
-                                <td class="px-6 py-4 text-zinc-400 whitespace-nowrap">20 November 2027</td>
+                                <td class="px-6 py-4 text-zinc-300">Refilled on 13 November 2026</td>
+                                <td class="px-6 py-4 text-zinc-400 whitespace-nowrap">12 November 2027</td>
                             </tr>
                             <tr class="border-b border-zinc-800 last:border-0 align-top">
                                 <th scope="row" class="px-6 py-4 text-left font-bold text-white">Aluva</th>
-                                <td class="px-6 py-4 text-zinc-300">Given for refilling</td>
-                                <td class="px-6 py-4 text-zinc-400 whitespace-nowrap">20 November 2027</td>
+                                <td class="px-6 py-4 text-zinc-300">Refilled on 13 November 2026</td>
+                                <td class="px-6 py-4 text-zinc-400 whitespace-nowrap">12 November 2027</td>
                             </tr>
                             <tr class="border-b border-zinc-800 last:border-0 align-top">
                                 <th scope="row" class="px-6 py-4 text-left font-bold text-white">LuLu</th>
@@ -321,8 +256,8 @@
             <section class="bg-[#121212] border border-[#27272a] rounded-xl shadow-lg p-6 mb-12" aria-labelledby="fire-extinguisher-updates-title">
                 <h3 id="fire-extinguisher-updates-title" class="text-lg font-bold text-white mb-4">Additional Updates</h3>
                 <ul class="space-y-3 text-sm text-zinc-300 leading-relaxed">
-                    <li><strong class="text-white">Cylinder Refilling:</strong> 6 fire extinguisher cylinders given for refilling from Kakkanad, Edachira and Aluva.</li>
-                    <li><strong class="text-white">Standby Date:</strong> 20 November 2027.</li>
+                    <li><strong class="text-white">Cylinder Refilling:</strong> Fire extinguishers at Kakkanad (Seaport), Edachira and Aluva were refilled on 13 November 2026.</li>
+                    <li><strong class="text-white">Standby Date:</strong> 12 November 2027.</li>
                 </ul>
             </section>
         </div>
@@ -335,7 +270,7 @@
         // DATA DEFINITIONS
         // ==========================================
 
-        const octoberReportData = [
+        const novemberReportData = [
             {
                 "outlet": "Aluva",
                 "icon": "fa-store",
@@ -348,16 +283,18 @@
                         "name": "Completed Maintenance and Facility Improvements",
                         "icon": "fa-screwdriver-wrench",
                         "tasks": [
-                            "Cleaned and repaired all air-conditioning units.",
-                            "Completed a machine repair; the equipment type requires confirmation.",
-                            "Replaced the toilet seat cover and repaired the toilet fixture.",
-                            "Replaced the angle valve.",
-                            "Replaced the broken dome light.",
-                            "Cleared the bathroom blockage at the ladies’ hostel.",
-                            "Replaced the tap in the glass washing area.",
-                            "Repaired the lift in the mandi section.",
-                            "Repaired the shawaya machine switch.",
-                            "Cleaned the alfaham hood."
+                            "Finished the birthday backdrop.",
+                            "Fitted the lift’s hoist track.",
+                            "Fitted the fan in the Malayali staff room.",
+                            "Repaired the Majlis fan.",
+                            "Repaired the wall fan.",
+                            "Changed the pantry light.",
+                            "Fitted a wall fan in the Hindi staff room.",
+                            "Set up a “No Parking” board in the parking area.",
+                            "Set up the front floodlight.",
+                            "Repaired the water heater.",
+                            "Repaired the wooden chair.",
+                            "Refilled the fire extinguishers on 13 November 2026."
                         ]
                     }
                 ]
@@ -374,50 +311,11 @@
                         "name": "Completed Maintenance and Facility Improvements",
                         "icon": "fa-screwdriver-wrench",
                         "tasks": [
-                            "Completed cement work in the storeroom.",
-                            "Completed the juice counter work.",
-                            "Fixed the light and mirror.",
-                            "Repaired the washing area.",
-                            "Repaired the shawarma machine.",
-                            "Rectified the pipe leakage in the passing area.",
-                            "Completed tile work in the front area.",
-                            "Refixed the toilet seat cover."
-                        ]
-                    }
-                ]
-            },
-            {
-                "outlet": "LuLu",
-                "icon": "fa-store",
-                "theme": {
-                    "text": "text-purple-400",
-                    "bg": "bg-purple-500/10 border border-purple-500/20"
-                },
-                "categories": [
-                    {
-                        "name": "Completed Maintenance and Facility Improvements",
-                        "icon": "fa-screwdriver-wrench",
-                        "tasks": [
-                            "Repaired the tawa (griddle) and fryer."
-                        ]
-                    }
-                ]
-            },
-            {
-                "outlet": "Edachira",
-                "icon": "fa-store",
-                "theme": {
-                    "text": "text-emerald-400",
-                    "bg": "bg-emerald-500/10 border border-emerald-500/20"
-                },
-                "categories": [
-                    {
-                        "name": "Completed Maintenance and Facility Improvements",
-                        "icon": "fa-screwdriver-wrench",
-                        "tasks": [
-                            "Repaired the signboard and clip-on board.",
-                            "Repaired the fryer and the washing area fan.",
-                            "Completed the pipeline work."
+                            "Fixed the juice counter rack.",
+                            "Completed kitchen area work.",
+                            "Fixed the hand wash dispenser.",
+                            "Cleaned and refitted the inverter battery.",
+                            "Refitted the table bush."
                         ]
                     }
                 ]
@@ -434,16 +332,40 @@
                         "name": "Completed Maintenance and Facility Improvements",
                         "icon": "fa-screwdriver-wrench",
                         "tasks": [
-                            "Replaced the pipe spindle in the washing area.",
-                            "Repaired the air blower.",
-                            "Refixed the broken tiles.",
-                            "Thoroughly cleaned the entire area."
+                            "Repaired the gas tube.",
+                            "Changed the tap handle.",
+                            "Repaired the exhaust.",
+                            "Refixed the tiles in the alfaham area.",
+                            "Refilled the fire extinguishers on 13 November 2026."
                         ]
                     }
                 ]
             },
             {
-                "outlet": "Common Works",
+                "outlet": "Edachira",
+                "icon": "fa-store",
+                "theme": {
+                    "text": "text-emerald-400",
+                    "bg": "bg-emerald-500/10 border border-emerald-500/20"
+                },
+                "categories": [
+                    {
+                        "name": "Completed Maintenance and Facility Improvements",
+                        "icon": "fa-screwdriver-wrench",
+                        "tasks": [
+                            "Repaired the ceiling fan.",
+                            "Repaired the fryer.",
+                            "Changed a light.",
+                            "Repaired a switch.",
+                            "Cleaned the drain.",
+                            "Changed the store light.",
+                            "Refilled the fire extinguishers on 13 November 2026."
+                        ]
+                    }
+                ]
+            },
+            {
+                "outlet": "Office",
                 "icon": "fa-building",
                 "theme": {
                     "text": "text-pink-400",
@@ -454,17 +376,16 @@
                         "name": "Completed Maintenance and Facility Improvements",
                         "icon": "fa-screwdriver-wrench",
                         "tasks": [
-                            "Installed hairnet holders in all outlets.",
-                            "Completed tile work in the office.",
-                            "Installed clothes-hanging hooks in all staff rooms.",
-                            "Removed waste from all staff rooms."
+                            "Provided a new connection at the meeting table.",
+                            "Repaired the vacuum cleaner.",
+                            "Set up a dedicated area for the electrical section on the rooftop."
                         ]
                     }
                 ]
             }
         ];
 
-        const novemberPlanData = [
+        const decemberPlanData = [
             {
                 "outlet": "Aluva",
                 "icon": "fa-store",
@@ -477,12 +398,7 @@
                         "name": "Upcoming Maintenance Plan",
                         "icon": "fa-screwdriver-wrench",
                         "tasks": [
-                            "Repaint the chairs and tables.",
-                            "Set up the manager’s room in the old office.",
-                            "Complete the roadside hoarding installation and remaining signage works.",
-                            "Install a microphone in the pantry area.",
-                            "Refix the tiles in the shawarma area and the floor tiles.",
-                            "Complete the pending electrical panel work."
+                            "Complete the electrical work."
                         ]
                     }
                 ]
@@ -499,63 +415,83 @@
                         "name": "Upcoming Maintenance Plan",
                         "icon": "fa-screwdriver-wrench",
                         "tasks": [
-                            "Complete the remaining renovation work.",
-                            "Trim the tree branches."
+                            "Repair the generator."
+                        ]
+                    }
+                ]
+            },
+            {
+                "outlet": "LuLu",
+                "icon": "fa-store",
+                "theme": {
+                    "text": "text-purple-400",
+                    "bg": "bg-purple-500/10 border border-purple-500/20"
+                },
+                "categories": [
+                    {
+                        "name": "Upcoming Maintenance Plan",
+                        "icon": "fa-screwdriver-wrench",
+                        "tasks": [
+                            "Provide a stand."
                         ]
                     }
                 ]
             }
         ];
 
+        // Source: ELECTRICITY&WATER BILL COMPARISON (1).xlsx, Sheet1.
+        // Latest three recorded bills per displayed meter; blanks omitted, explicit zeros retained.
+        // Workbook INFOPARK rows map to the existing Edachira outlet.
         const ksebData = {
             "Aluva": [
-                { "name": "SHOP", "data": { "Jul-26": 137196, "Aug-26": 127315, "Sep-26": 126868 } },
-                { "name": "OFFICE", "data": { "Apr-26": 23721, "Jun-26": 23257, "Aug-26": 23314 } },
-                { "name": "MANAGERS ROOM", "data": { "Apr-26": 10976, "Jun-26": 6962, "Aug-26": 5554 } },
-                { "name": "HINDI STAFF ROOM", "data": { "Apr-26": 11571, "Jun-26": 9742, "Aug-26": 0 } },
-                { "name": "MALAYALEE STAFF ROOM", "data": { "Jun-26": 6152, "Jul-26": 3454, "Aug-26": 3025 } },
-                { "name": "LADIES STAFF ROOM", "data": { "Apr-26": 3614, "Jun-26": 2683, "Aug-26": 2689 } }
+                {"name": "SHOP", "data": {"Oct-26": 135202, "Nov-26": 148997, "Dec-26": 145787}},
+                {"name": "OFFICE", "data": {"Jun-26": 23257, "Aug-26": 23314, "Oct-26": 22016}},
+                {"name": "MANAGERS ROOM", "data": {"Jun-26": 6962, "Aug-26": 5554, "Oct-26": 6834}},
+                {"name": "HINDI STAFF ROOM", "data": {"Jun-26": 9742, "Aug-26": 0, "Oct-26": 12888}},
+                {"name": "MALAYALEE STAFF ROOM", "data": {"Jun-26": 6152, "Jul-26": 3454, "Aug-26": 3025}},
+                {"name": "LADIES STAFF ROOM", "data": {"Jun-26": 2683, "Aug-26": 2689, "Oct-26": 2417}}
             ],
             "Kalamassery": [
-                { "name": "SHOP", "data": { "Jun-26": 73260, "Jul-26": 69573, "Aug-26": 77892 } },
-                { "name": "SHAWARMA SHOP", "data": { "Apr-26": 585, "Jun-26": 583, "Aug-26": 788 } },
-                { "name": "MALAYALEE STAFF ROOM", "data": { "Oct-25": 2099, "Dec-25": 0, "Feb-26": 0 } },
-                { "name": "HINDI STAFF ROOM", "data": { "Oct-25": 5676, "Dec-25": 5667, "Feb-26": 6089 } },
-                { "name": "OTHER BUILDING 1", "data": { "Apr-26": 1501, "Jun-26": 2794, "Aug-26": 2434 } },
-                { "name": "OTHER BUILDING 2", "data": { "Apr-26": 1778, "Jun-26": 3988, "Aug-26": 4167 } },
-                { "name": "OTHER BUILDING 3", "data": { "Apr-26": 1730, "Jun-26": 2052, "Aug-26": 1437 } },
-                { "name": "OTHER BUILDING 4", "data": { "Apr-26": 191, "Jun-26": 191, "Aug-26": 190 } }
+                {"name": "SHOP", "data": {"Sep-26": 75089, "Oct-26": 100926, "Nov-26": 78598}},
+                {"name": "SHAWARMA SHOP", "data": {"Jun-26": 583, "Aug-26": 788, "Oct-26": 585}},
+                {"name": "MALAYALEE STAFF ROOM", "data": {"Oct-25": 2099, "Dec-25": 0, "Feb-26": 0}},
+                {"name": "HINDI STAFF ROOM", "data": {"Oct-25": 5676, "Dec-25": 5667, "Feb-26": 6089}},
+                {"name": "OTHER BUILDING 1", "data": {"Jun-26": 2794, "Aug-26": 2434, "Oct-26": 2240}},
+                {"name": "OTHER BUILDING 2", "data": {"Jun-26": 3988, "Aug-26": 4167, "Oct-26": 2724}},
+                {"name": "OTHER BUILDING 3", "data": {"Jun-26": 2052, "Aug-26": 1437, "Oct-26": 1891}},
+                {"name": "OTHER BUILDING 4", "data": {"Jun-26": 191, "Aug-26": 190, "Oct-26": 191}},
+                {"name": "SUDHEER KLY", "data": {"Oct-26": 696}}
             ],
             "Kakkanad": [
-                { name: "SHOP", data: { "Jun-26": 5779, "Jul-26": 7799, "Aug-26": 8201 } },
-                { name: "STAFF ROOM", data: { "Jun-26": 2386, "Jul-26": 1770, "Aug-26": 2670 } }
+                {"name": "SHOP", "data": {"Sep-26": 7860, "Oct-26": 8946, "Nov-26": 8794}},
+                {"name": "STAFF ROOM", "data": {"Jul-26": 1770, "Aug-26": 2670, "Oct-26": 5775}}
             ],
             "Edachira": [
-                { name: "SHOP", data: { "Apr-26": 88869, "Jun-26": 93495, "Aug-26": 194007 } },
-                { name: "STAFF ROOM", data: { "Apr-26": 3622, "Jun-26": 3254, "Aug-26": 7514 } }
+                {"name": "SHOP", "data": {"Jun-26": 93495, "Aug-26": 194007, "Oct-26": 113410}},
+                {"name": "STAFF ROOM", "data": {"Jun-26": 3254, "Aug-26": 7514, "Oct-26": 4272}}
             ],
             "Scroll": [
-                { name: "SHOP", data: { "Jun-26": 3427, "Aug-26": 18391 } },
-                { name: "STAFF ROOM", data: { "Jun-26": 0 } }
+                {"name": "SHOP", "data": {"Jun-26": 3427, "Aug-26": 18391}},
+                {"name": "STAFF ROOM", "data": {"Jun-26": 0}}
             ]
         };
 
         const waterData = {
             "Aluva": [
-                { name: "OFFICE", data: { "Feb-26": 945, "Apr-26": 831, "Jun-26": 751 } },
-                { name: "MANAGERS ROOM", data: { "Feb-26": 148, "Apr-26": 1040, "Jun-26": 153 } },
-                { name: "HINDI STAFF ROOM", data: { "Apr-26": 639, "Jun-26": 639, "Aug-26": 10897 } },
-                { name: "MALAYALEE STAFF ROOM", data: { "Apr-26": 1862, "Jun-26": 7894, "Aug-26": 2927 } }
+                {"name": "OFFICE", "data": {"Aug-26": 751, "Oct-26": 761, "Dec-26": 751}},
+                {"name": "MANAGERS ROOM", "data": {"Jun-26": 153, "Aug-26": 1191, "Oct-26": 625}},
+                {"name": "HINDI STAFF ROOM", "data": {"Jun-26": 639, "Aug-26": 10897, "Oct-26": 3458}},
+                {"name": "MALAYALEE STAFF ROOM", "data": {"Jun-26": 7894, "Aug-26": 2927, "Oct-26": 2188}}
             ],
             "Kalamassery": [
-                { name: "SHOP", data: { "Mar-26": 14656, "May-26": 704, "Jul-26": 13159 } },
-                { name: "HINDI STAFF ROOM", data: { "Nov-25": 2943, "Jan-26": 3101, "Mar-26": 3025 } }
+                {"name": "SHOP", "data": {"Jul-26": 13159, "Sep-26": 6501, "Nov-26": 1769}},
+                {"name": "HINDI STAFF ROOM", "data": {"Nov-25": 2943, "Jan-26": 3101, "Mar-26": 3025}}
             ],
             "Kakkanad": [
-                { name: "STAFF ROOM", data: { "Apr-26": 2393, "Jun-26": 1379, "Aug-26": 1390 } }
+                {"name": "STAFF ROOM", "data": {"Jun-26": 1379, "Aug-26": 1390, "Oct-26": 1815}}
             ],
             "Edachira": [
-                { name: "STAFF ROOM", data: { "Oct-25": 2541, "Feb-26": 5862, "Aug-26": 8557 } }
+                {"name": "STAFF ROOM", "data": {"Feb-26": 5862, "Aug-26": 8557, "Oct-26": 8917}}
             ]
         };
 
@@ -593,23 +529,23 @@
             {
                 outlet: "Aluva & Kalamassery",
                 completed: [
-                    { date: "10 October 2026", type: "Gel Application", location: "Main Outlets" },
-                    { date: "22 October 2026", type: "Spray Treatment", location: "Main Outlets" }
+                    { date: "10 November 2026", type: "Gel Service", location: "Main Outlets" },
+                    { date: "26 November 2026", type: "Spray Service", location: "Main Outlets" }
                 ],
                 planned: [
-                    { date: "10 November 2026", type: "Gel Service", location: "Main Outlets" },
-                    { date: "26 November 2026", type: "Second Service", location: "Main Outlets" }
+                    { date: "11 December 2026", type: "Gel Service", location: "Main Outlets" },
+                    { date: "22 December 2026", type: "Spray Treatment", location: "Main Outlets" }
                 ]
             },
             {
                 outlet: "Kakkanad & Edachira",
                 completed: [
-                    { date: "11 October 2026", type: "Gel Application", location: "Main Outlets" },
-                    { date: "23 October 2026", type: "Spray Treatment", location: "Main Outlets" }
-                ],
-                planned: [
                     { date: "12 November 2026", type: "Pest Control Service", location: "Main Outlets" },
                     { date: "23 November 2026", type: "Spray Service", location: "Main Outlets" }
+                ],
+                planned: [
+                    { date: "12 December 2026", type: "Gel Service", location: "Main Outlets" },
+                    { date: "23 December 2026", type: "Spray Treatment", location: "Main Outlets" }
                 ]
             }
         ];
@@ -644,16 +580,16 @@
 
         function init() {
             // Render basic tabs on initial load
-            renderMaintenanceCards(octoberReportData, 'maintenance-october-report-container');
-            renderMaintenanceCards(novemberPlanData, 'maintenance-november-container');
+            renderMaintenanceCards(novemberReportData, 'maintenance-november-report-container');
+            renderMaintenanceCards(decemberPlanData, 'maintenance-december-container');
             renderPestControl();
             renderCompliance(); 
             renderAdminLogistics();
         }
 
         function switchTab(tabId) {
-            const views = ['ops-maint-view', 'utilities-view', 'admin-comp-view', 'pest-control-view', 'market-analysis-view', 'fire-extinguisher-view'];
-            const btns = ['tab-ops-maint', 'tab-utilities', 'tab-admin-comp', 'tab-pest-control', 'tab-market-analysis', 'tab-fire-extinguisher'];
+            const views = ['ops-maint-view', 'utilities-view', 'admin-comp-view', 'pest-control-view', 'fire-extinguisher-view'];
+            const btns = ['tab-ops-maint', 'tab-utilities', 'tab-admin-comp', 'tab-pest-control', 'tab-fire-extinguisher'];
             const activeClass = "w-max shrink-0 md:w-full flex items-center justify-start px-4 py-3 rounded-lg text-left text-sm font-bold transition-all bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 text-white shadow-lg shadow-pink-500/20 border border-transparent whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black";
             const inactiveClass = "w-max shrink-0 md:w-full flex items-center justify-start px-4 py-3 rounded-lg text-left text-sm font-medium transition-colors text-zinc-400 hover:text-white hover:bg-zinc-800 border border-transparent whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pink-400 focus-visible:ring-offset-2 focus-visible:ring-offset-black";
 
@@ -685,15 +621,15 @@
 
         // Sub-Tab Switcher for Operations & Maintenance
         function switchMaintTab(tab) {
-            const reportContainer = document.getElementById('maintenance-october-report-container');
-            const planContainer = document.getElementById('maintenance-november-container');
-            const reportBtn = document.getElementById('maint-tab-october-report');
-            const planBtn = document.getElementById('maint-tab-november');
+            const reportContainer = document.getElementById('maintenance-november-report-container');
+            const planContainer = document.getElementById('maintenance-december-container');
+            const reportBtn = document.getElementById('maint-tab-november-report');
+            const planBtn = document.getElementById('maint-tab-december');
 
             const activeClass = "px-4 py-1.5 rounded-md text-sm font-bold bg-gradient-to-r from-orange-500 via-pink-500 to-blue-500 text-white shadow-sm whitespace-nowrap";
             const inactiveClass = "px-4 py-1.5 rounded-md text-sm font-medium text-zinc-400 hover:text-white hover:bg-zinc-800 transition-colors whitespace-nowrap";
 
-            if (tab === 'october-report') {
+            if (tab === 'november-report') {
                 reportContainer.classList.remove('hidden');
                 planContainer.classList.add('hidden');
                 reportBtn.className = activeClass;
@@ -779,7 +715,7 @@
                 let completedSection = completedHTML ? `
                     <div class="mb-5">
                         <h4 class="text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3 flex items-center justify-between">
-                            <span>October 2026</span>
+                            <span>November 2026</span>
                             <span class="bg-green-500/10 text-green-400 text-[10px] px-2 py-0.5 rounded border border-green-500/20">Done</span>
                         </h4>
                         <div class="bg-zinc-900/50 rounded-lg p-3 border border-zinc-800">
@@ -801,7 +737,7 @@
                             ${completedSection}
                             ${plannedHTML ? `<div>
                                 <h4 class="text-xs font-bold text-zinc-500 uppercase tracking-wider mb-3 flex items-center justify-between">
-                                    <span>November 2026 Plan</span>
+                                    <span>December 2026 Plan</span>
                                     <span class="bg-blue-500/10 text-blue-400 text-[10px] px-2 py-0.5 rounded border border-blue-500/20">Plan</span>
                                 </h4>
                                 <div class="bg-zinc-900 rounded-lg p-3 border border-zinc-700 shadow-inner">
@@ -854,15 +790,17 @@
                 const labels = Object.keys(area.data);
                 const dataPoints = Object.values(area.data);
                 
-                // Calculate month-over-month trend
+                // Compare the last two recorded bills (billing intervals vary).
                 let trendHTML = '';
                 if (dataPoints.length >= 2) {
                     const latest = dataPoints[dataPoints.length - 1];
                     const previous = dataPoints[dataPoints.length - 2];
                     const diff = latest - previous;
-                    const percent = previous > 0 ? ((diff / previous) * 100).toFixed(1) : (diff > 0 ? "100" : "0");
+                    const percent = previous > 0 ? ((diff / previous) * 100).toFixed(1) : "0";
                     
-                    if (diff > 0) {
+                    if (previous === 0 && latest > 0) {
+                        trendHTML = `<span class="bg-orange-500/10 text-orange-400 text-xs font-semibold px-2.5 py-1 rounded border border-orange-500/20">From ${formatINR(previous)}</span>`;
+                    } else if (diff > 0) {
                         if(percent > 50) {
                             trendHTML = `<span class="bg-red-500/10 text-red-400 text-xs font-semibold px-2.5 py-1 rounded border border-red-500/30"><i class="fa-solid fa-arrow-up mr-1"></i>${percent}% (High Alert)</span>`;
                         } else {
@@ -964,9 +902,11 @@
                     const latest = dataPoints[dataPoints.length - 1];
                     const previous = dataPoints[dataPoints.length - 2];
                     const diff = latest - previous;
-                    const percent = previous > 0 ? ((diff / previous) * 100).toFixed(1) : (diff > 0 ? "100" : "0");
+                    const percent = previous > 0 ? ((diff / previous) * 100).toFixed(1) : "0";
                     
-                    if (diff > 0) {
+                    if (previous === 0 && latest > 0) {
+                        trendHTML = `<span class="bg-orange-500/10 text-orange-400 text-xs font-semibold px-2.5 py-1 rounded border border-orange-500/20">From ${formatINR(previous)}</span>`;
+                    } else if (diff > 0) {
                         if(percent > 50) {
                             trendHTML = `<span class="bg-red-500/10 text-red-400 text-xs font-semibold px-2.5 py-1 rounded border border-red-500/30"><i class="fa-solid fa-arrow-up mr-1"></i>${percent}% (Spike)</span>`;
                         } else {
